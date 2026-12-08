@@ -1,4 +1,4 @@
-# Country Weather Dashboard
+# City Weather Finder
 
 A React application that allows users to search for cities and view their current weather conditions using the Open-Meteo API.
 
@@ -52,13 +52,13 @@ Used to retrieve current weather conditions using the selected city's coordinate
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone City-Weather-Finder
    ```
 
 2. Navigate into the project folder:
 
    ```bash
-   cd weather-dashboard
+   cd City Weather Finder
    ```
 
 3. Install dependencies:
