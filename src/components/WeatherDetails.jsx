@@ -6,6 +6,7 @@ function WeatherDetails({selectedCity}){
     const [weather,setWeather] = useState(null)
 
     useEffect(()=>{
+        alert('Scroll to bottom to view weather details')
         async function fetchWeather() {
             try{
                 const response = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${selectedCity.latitude}&longitude=${selectedCity.longitude}&current=temperature_2m,relative_humidity_2m,apparent_temperature,wind_speed_10m`)
